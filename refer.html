@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Get your referral code | Advanced Freight Dynamics</title>
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="preview-bar">PREVIEW ONLY. Prototype for Steve and Alana to review. Nothing you enter here is saved or sent.</div>
+<header class="top"><a href="index.html"><img src="assets/afd-logo.png" alt="Advanced Freight Dynamics"></a><a class="call" href="tel:+12816515462">Call (281) 651-5462</a></header>
+<main class="wrap">
+<span class="tag">Referral program</span>
+<h2 style="margin-top:12px">Get your referral code</h2>
+<div id="intro">
+<p style="font-weight:600">Know an experienced heavy haul CDL-A driver? Get your own code, link and QR code. When someone applies through your link or scans your QR code, your code is attached to their application automatically.</p>
+<div class="card bonus"><b>Referral bonus:</b> <span data-bonus>$[AMOUNT PENDING APPROVAL]</span><br>
+<span class="hint">Amount and payout timing are not final until AFD management approves them. The person you refer still has to meet the hiring requirements: CDL-A, 3+ years of permitted heavy haul, and hydraulic, steerable or dual lane trailer experience. Not entry level.</span></div>
+</div>
+<form id="referForm">
+<label for="name">Your full name</label><input id="name" name="name" required autocomplete="name">
+<label for="rphone">Your cell phone</label><input id="rphone" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+<label for="remail">Your email</label><input id="remail" name="email" type="email" autocomplete="email">
+<label for="rel">How do you know AFD?</label>
+<select id="rel" name="rel" required><option value="">Choose one</option><option>AFD driver</option><option>Escort / pilot car company</option><option>Mechanic or shop</option><option>Former AFD employee</option><option>Other</option></select>
+<p style="margin:18px 0 10px"><button class="btn" type="submit">Get my code</button></p>
+</form>
+<div id="result" style="display:none">
+<div class="card" id="demoBox" style="display:none"><b>Demo mode.</b> Nothing was saved or sent. In the live version your code is added to the referrer list the moment you tap the button.</div>
+<p style="font:700 20px BW;margin:0">Your referral code</p>
+<div class="codebox" id="myCode"></div>
+<p style="font:700 20px BW;margin:16px 0 6px">Your link</p>
+<div class="linkbox" id="myLink"></div>
+<div class="row2"><button class="btn alt" id="copyLink" type="button" style="font-size:24px">Copy link</button>
+<a class="btn alt" id="smsBtn" href="#" style="font-size:24px">Text it to a driver</a></div>
+<p style="font:700 20px BW;margin:22px 0 0">Your QR code</p>
+<canvas id="qr" width="400" height="400"></canvas>
+<a class="btn" id="dlQr" href="#" download="qr.png">Download QR code (PNG)</a>
+<p class="hint" style="margin-top:12px">Print it, put it on your phone, or send the image. When a driver scans it, the apply page opens with your code already filled in.</p>
+<label for="smsText" style="margin-top:20px">Message you can send</label>
+<textarea id="smsText" rows="4" readonly style="width:100%;font:400 18px/1.3 BW;padding:10px;border:2px solid #8aa0c4;border-radius:8px"></textarea>
+</div>
+</main>
+<footer><b>ADVANCED FREIGHT DYNAMICS LLC</b><br>14389 FM 1485, Conroe, TX 77306<br>
+<a href="tel:+12816515462">(281) 651-5462</a> &nbsp;|&nbsp; <a href="mailto:recruiting@afd-web.com">recruiting@afd-web.com</a><br>
+<small>A referral is not a job offer. Every referred driver goes through the same hiring process and has to meet the same requirements.</small></footer>
+<script src="js/qrcode.js"></script><script src="js/config.js"></script><script src="js/app.js"></script>
+</body></html>

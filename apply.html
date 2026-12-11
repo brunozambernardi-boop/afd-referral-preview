@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Apply | Advanced Freight Dynamics</title>
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="preview-bar">PREVIEW ONLY. Prototype for Steve and Alana to review. Nothing you enter here is saved or sent.</div>
+<header class="top"><a href="index.html"><img src="assets/afd-logo.png" alt="Advanced Freight Dynamics"></a><a class="call" href="tel:+12816515462">Call (281) 651-5462</a></header>
+<main class="wrap">
+<span class="tag">Driver application</span>
+<h2 style="margin-top:12px">Heavy Haul CDL-A</h2>
+<div class="okbox ok" id="okBox"><b>Thanks. Your application is in.</b><br>Recruiting will call you from (281) 651-5462. You can also reach us at recruiting@afd-web.com.</div>
+<div class="card" id="demoBox" style="display:none">
+<b>Demo mode.</b> Nothing was sent. In the live version this goes straight into the recruiting tracker. This is what would be sent:
+<div class="mono" id="demoJson"></div>
+<a class="btn alt" id="demoMail" href="#" style="margin-top:12px;font-size:24px">Email this to recruiting instead</a>
+</div>
+<form id="applyForm" novalidate="false">
+<div class="card" style="margin-top:14px"><b>Requirements:</b> CDL-A, 3+ years of permitted heavy haul, and hydraulic, steerable or dual lane trailer experience. Not entry level. No new CDL holders or trainees.</div>
+<label for="refcode">Referral code</label>
+<input id="refcode" name="refcode" autocomplete="off" autocapitalize="characters" placeholder="Leave blank if nobody sent you" maxlength="14">
+<p class="hint" id="refNote"></p>
+<div class="cols"><div><label for="first">First name</label><input id="first" name="first" required autocomplete="given-name"></div>
+<div><label for="last">Last name</label><input id="last" name="last" required autocomplete="family-name"></div></div>
+<label for="phone">Cell phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+<label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+<label for="city">City and state</label><input id="city" name="city" required autocomplete="address-level2">
+<label for="cdla">Do you have a Class A CDL?</label>
+<select id="cdla" name="cdla" required><option value="">Choose one</option><option value="yes">Yes</option><option value="no">No</option></select>
+<label for="years">Years hauling permitted heavy haul</label>
+<select id="years" name="years" required><option value="">Choose one</option><option value="0-2">Less than 3 years</option><option value="3-5">3 to 5 years</option><option value="6-10">6 to 10 years</option><option value="10+">More than 10 years</option></select>
+<fieldset><legend>Trailer experience (check all that apply)</legend>
+<label class="chk"><input type="checkbox" name="trailer" value="Hydraulic">Hydraulic trailers</label>
+<label class="chk"><input type="checkbox" name="trailer" value="Steerable">Steerable trailers</label>
+<label class="chk"><input type="checkbox" name="trailer" value="Dual lane">Dual lane trailers</label>
+</fieldset>
+<div class="warn" id="barWarn">This job is for experienced heavy haul drivers only: CDL-A, 3+ years of permitted heavy haul, and hydraulic, steerable or dual lane trailer experience. It is not entry level, so we can't take new CDL holders or trainees. If that changes, come back and apply.</div>
+<label for="notes">Anything else we should know? (optional)</label><textarea id="notes" name="notes" rows="3"></textarea>
+<p style="margin:18px 0 10px"><button class="btn" id="submitBtn" type="submit">Send my application</button></p>
+<p class="hint">Questions? Call (281) 651-5462 or email recruiting@afd-web.com</p>
+</form>
+</main>
+<footer><b>ADVANCED FREIGHT DYNAMICS LLC</b><br>14389 FM 1485, Conroe, TX 77306<br>
+<a href="tel:+12816515462">(281) 651-5462</a> &nbsp;|&nbsp; <a href="mailto:recruiting@afd-web.com">recruiting@afd-web.com</a><br>
+<small>A referral is not a job offer. Every referred driver goes through the same hiring process and has to meet the same requirements.</small></footer>
+<script src="js/qrcode.js"></script><script src="js/config.js"></script><script src="js/app.js"></script>
+</body></html>
