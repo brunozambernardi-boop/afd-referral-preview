@@ -141,6 +141,8 @@
         var txt = "Advanced Freight Dynamics in Conroe, TX is hiring experienced heavy haul CDL-A drivers. Apply here and my referral code is filled in for you: "+link;
         document.getElementById("smsText").value = txt;
         document.getElementById("smsBtn").href = "sms:?&body="+encodeURIComponent(txt);
+        document.getElementById("regMail").href = mailto("Register my referral code "+code,[
+          "Please register my AFD referral code.","","Code: "+code,"Name: "+name,"Phone: "+data.phone,"Email: "+data.email,"How I know AFD: "+data.relationship]);
         if(res.demo) document.getElementById("demoBox").style.display="block";
         window.scrollTo(0,0);
       }).catch(function(){ b.disabled=false; b.textContent="Get my code"; alert("That did not go through. Call "+C.PHONE_DISPLAY+"."); });
