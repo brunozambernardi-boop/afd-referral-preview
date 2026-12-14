@@ -7,8 +7,8 @@ window.AFD_CONFIG = {
   RECRUITING_EMAIL: "recruiting@afd-web.com",
   PHONE_DISPLAY: "(281) 651-5462",
   PHONE_TEL: "+12816515462",
-  // Referral bonus stays a placeholder until Steve Lyons or Alana approve an amount.
-  BONUS_TEXT: "$[AMOUNT PENDING APPROVAL]",
+  // Bonus amount not approved: never show a dollar figure or placeholder. Pages say "cash referral bonus, paid once your driver is hired and stays on".
+  BONUS_TEXT: "",
   // Referral links point at the landing page of whatever site hosts this folder.
   LANDING_PATH: "index.html",
   REF_DAYS: 30
