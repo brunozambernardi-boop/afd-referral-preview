@@ -7,7 +7,6 @@
     var m = /[?&]ref=([^&#]*)/i.exec(location.search);
     return m ? clean(decodeURIComponent(m[1])) : "";
   }
-  // Referral capture: URL first, then the code remembered from an earlier page (first touch wins for 30 days).
   function getRef(){
     var u = fromUrl();
     try {
@@ -33,7 +32,6 @@
     return "mailto:"+C.RECRUITING_EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(lines.join("\n"));
   }
 
-  // ---------- landing ----------
   function initLanding(){
     var code = getRef();
     var ban = document.getElementById("refBanner");
@@ -41,7 +39,6 @@
     document.querySelectorAll("a[data-apply]").forEach(function(a){ a.href = withRef("apply.html", code); });
   }
 
-  // ---------- apply ----------
   function initApply(){
     var f = document.getElementById("applyForm"); if(!f) return;
     var code = getRef();
@@ -101,8 +98,7 @@
     });
   }
 
-  // ---------- referrer sign-up ----------
-  var ALPHA = "ABCDEFGHJKMNPQRTUVWXYZ2346789"; // no 0/O/1/I/L/S/5 lookalikes
+  var ALPHA = "ABCDEFGHJKMNPQRTUVWXYZ2346789";
   function makeCode(name){
     var parts = name.trim().toUpperCase().replace(/[^A-Z ]/g,"").split(/\s+/).filter(Boolean);
     var ini = (parts[0]||"X")[0] + (parts.length>1 ? parts[parts.length-1][0] : "X");
